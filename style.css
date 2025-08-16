@@ -1,0 +1,599 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+  font-family: "Roboto", sans-serif;
+}
+.navbar{
+    padding:10px;
+    display:flex;
+    color:#0C412A;
+    justify-content: space-around;
+    gap:10px;
+    align-items: center;
+    position:sticky;
+    top:0;
+    background-color: white;
+    z-index:1;
+
+}
+.navbar_s1{
+    color:#0C412A;
+    display: flex;
+}
+.navbar_s2{
+    padding:10px;
+    display:flex;
+    gap:30px;
+    align-items: center;
+}
+.navbar_s3{
+    padding:10px;
+    display:flex;
+    gap:15px;
+    align-items: center;
+}
+.navbar_s3 button{
+    color:white;
+    background-color:#0C412A;
+    border-radius:20px;
+    padding:10px;
+}
+.wherego{
+    margin-top:15px;
+    padding:20px;
+    text-align: center;
+    font-size:30px;
+}
+.navbar_two{
+    justify-content: space-around;
+    margin-top: 15px;
+}
+.navbar-titles{
+    padding:10px;
+    display:flex;
+    align-items: center;
+    margin-left:30%;
+    font-size:18px; 
+    gap:20px;
+}
+.navbar-titles_des{
+    display: flex;
+    gap:10px;
+}
+.search
+{
+    
+   height:25px;
+    padding:10px;
+    border:solid black 1px;
+    border-radius: 30px;
+    margin: 0 auto; 
+    width: 60%;
+     margin-top:30px;
+     display: flex;
+     justify-content:space-between;
+     align-items: center;
+
+}
+.search__container input
+{
+border: none;
+
+align-items: center;
+background-color: transparent;
+}
+.search__container input:focus{
+    outline:none;
+
+}
+.search__button button{
+    background-color: #00EB5B;
+    color:#002B11;
+    padding:10px;
+    border-radius: 20px;
+    border:none;
+}
+.Animations{
+    height:500px;
+    width:70%;
+    margin: 30px auto;
+    background-color: #00EB5B;
+    color:#002B11;
+    border:none;
+    padding:20px;
+    border-radius: 10px;
+    display: flex;
+    position: relative;
+   
+}
+.Animations__image{
+    width: 50%;
+    height: 100%;
+    background-size: cover;
+    animation-name: changeimg;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+   animation-iteration-count: infinite;
+    background-image: url(./img/OIP.jpeg);
+}
+@keyframes changeimg {
+    0%{
+        background-image: url(./img/OIP.jpeg);
+         background-repeat: no-repeat;
+    }
+    25%{
+        background-image: url(./img/a2.jpeg);
+        background-repeat: no-repeat;
+    }
+    50%{
+        background-image: url(./img/a3.jpeg);
+        background-repeat: no-repeat;
+    }  75%{
+        background-image: url(./img/a4.jpeg);
+        background-repeat: no-repeat;
+    }  100%{
+        background-image: url(./img/OIP.jpeg);
+        background-repeat: no-repeat;
+    }
+}
+.Animations__description{
+    font-size: 40px;
+    flex-wrap: wrap;
+    display: flex;
+}
+.Animations__description{
+    width:2px;
+    height:400px;
+    background-color: black;
+    border:none;
+    margin: 0 20px;  
+}
+.Animations__words h2{
+    width:50%;
+    height:100%;   
+    position: absolute;
+    right:0;
+    top: 70px;    
+}
+.Animations__words__browse{
+    position: absolute;
+   font-size: 20px;
+    top:40%;
+    margin: 10px;
+
+}
+.Animations__words__buttom{
+    background-color:#002B11;
+    color:white;
+    border-radius: 30px;
+    padding: 20px;
+    position:absolute;
+    top:60%;
+   margin-left:14%;
+}
+.Interests__img
+{
+    display:flex;
+    gap:20px;
+    justify-content: space-around;
+    position: relative;
+}
+.Interests__img img{
+    width:300px;
+    height:250px;
+    border-radius: 10px;
+}
+.Interests__img__p1 h1{
+    position: absolute;
+    left: 40px;
+    top:70%;
+    color: white;
+   
+} 
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <!--GOOGLE FONTS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--FONTAWESOME-->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>TRIP ADVISOR</title>
+  </head>
+  <body>
+    <!--Navbar-->
+    <div class="navbar">
+      <div class="navbar_s1">
+        <h1 class="navbar_s1__title">Tripadvisor</h1>
+      </div>
+      <div class="navbar_s2">
+        <p>Discover</p>
+        <p>Trips</p>
+        <p>Review</p>
+        <p>More</p>
+      </div>
+      <div class="navbar_s3">
+        <i class="fa-solid fa-globe"></i>
+        <p>|</p>
+        <p>INR</p>
+        <p><button>SIGNUP</button></p>
+      </div>
+    </div>
+    <!--WHERE TO GO-->
+    <div class="wherego">
+      <h1 class="wherego__title">Where to ?</h1>
+    </div>
+    <!--NAVBAR titles-->
+    <div class="navbar_two">
+      <div class="navbar-titles">
+        <div class="navbar-titles_des">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <p>Search All</p>
+        </div>
+        <div class="navbar-titles_des">
+          <i class="fa-regular fa-bed"></i>
+          <p>Hotels</p>
+        </div>
+        <div class="navbar-titles_des">
+          <i class="fa-regular fa-camera"></i>
+          <p>Things to Do</p>
+        </div>
+        <div class="navbar-titles_des">
+          <i class="fa-solid fa-utensils"></i>
+          <p>Restaurants</p>
+        </div>
+        <div class="navbar-titles_des">
+          <i class="fa-regular fa-helicopter"></i>
+          <p>Flights</p>
+        </div>
+        <div class="navbar-titles_des">
+          <i class="fa-solid fa-key"></i>
+          <p>Holiday Homes</p>
+        </div>
+      </div>
+    </div>
+    <!--SEARCH-->
+    <div class="search">
+      <div class="search__container">
+        <input type="text" placeholder="Places to go,Things to do,Hotels...." />
+      </div>
+      <div class="search__button">
+        <button>SEARCH</button>
+      </div>
+    </div>
+    <!--Animations-->
+    <div class="Animations">
+      <div class="Animations__image"></div>
+      <div class="Animations__description">
+        <hr class="Animations__description__vertical" />
+      </div>
+      <div class="Animations__words">
+        <h2 style="font-size: 45px; text-align: center">
+          <b> Find Things to for everything you're into </b>
+        </h2>
+        <p class="Animations__words__browse">
+          Browse 400,000+ experiences and book with us
+        </p>
+        <p class="Animations__words__buttom">BOOK NOW</p>
+      </div>
+    </div>
+    <!--Interests-->
+    <div class="Interests">
+      <div class="Interests__title">
+        <h1>Find things to do by interest</h1>
+        <p>Whatever you're into,we've got it</p>
+      </div>
+      <div class="Interests__img">
+        <div class="Interests__img__p1">
+          <img src="./img/f1.jpeg" />
+          <h1>Outdoors</h1>
+        </div>
+        <div class="Interests__img__p2">
+          <img src="./img/f2.jpeg" />
+          <h1>Food</h1>
+        </div>
+        <div class="Interests__img__p3">
+          <img src="./img/f3.jpeg" />
+          <h1>Culture</h1>
+        </div>
+        <div class="Interests__img__p4">
+          <img src="./img/f4.jpeg" />
+          <h1>Water</h1>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>*{
+    margin:0;
+    padding:0;
+}
+body{
+  font-family: "Roboto", sans-serif;
+}
+.navbar{
+    padding:10px;
+    display:flex;
+    color:#0C412A;
+    justify-content: space-around;
+    gap:10px;
+    align-items: center;
+    position:sticky;
+    top:0;
+    background-color: white;
+    z-index:1;
+
+}
+.navbar_s1{
+    color:#0C412A;
+    display: flex;
+}
+.navbar_s2{
+    padding:10px;
+    display:flex;
+    gap:30px;
+    align-items: center;
+}
+.navbar_s3{
+    padding:10px;
+    display:flex;
+    gap:15px;
+    align-items: center;
+}
+.navbar_s3 button{
+    color:white;
+    background-color:#0C412A;
+    border-radius:20px;
+    padding:10px;
+}
+.wherego{
+    margin-top:15px;
+    padding:20px;
+    text-align: center;
+    font-size:30px;
+}
+.navbar_two{
+    justify-content: space-around;
+    margin-top: 15px;
+}
+.navbar-titles{
+    padding:10px;
+    display:flex;
+    align-items: center;
+    margin-left:30%;
+    font-size:18px; 
+    gap:20px;
+}
+.navbar-titles_des{
+    display: flex;
+    gap:10px;
+}
+.search
+{
+    
+   height:25px;
+    padding:10px;
+    border:solid black 1px;
+    border-radius: 30px;
+    margin: 0 auto; 
+    width: 60%;
+     margin-top:30px;
+     display: flex;
+     justify-content:space-between;
+     align-items: center;
+
+}
+.search__container input
+{
+border: none;
+
+align-items: center;
+background-color: transparent;
+}
+.search__container input:focus{
+    outline:none;
+
+}
+.search__button button{
+    background-color: #00EB5B;
+    color:#002B11;
+    padding:10px;
+    border-radius: 20px;
+    border:none;
+}
+.Animations{
+    height:500px;
+    width:70%;
+    margin: 30px auto;
+    background-color: #00EB5B;
+    color:#002B11;
+    border:none;
+    padding:20px;
+    border-radius: 10px;
+    display: flex;
+    position: relative;
+   
+}
+.Animations__image{
+    width: 50%;
+    height: 100%;
+    background-size: cover;
+    animation-name: changeimg;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+   animation-iteration-count: infinite;
+    background-image: url(./img/OIP.jpeg);
+}
+@keyframes changeimg {
+    0%{
+        background-image: url(./img/OIP.jpeg);
+         background-repeat: no-repeat;
+    }
+    25%{
+        background-image: url(./img/a2.jpeg);
+        background-repeat: no-repeat;
+    }
+    50%{
+        background-image: url(./img/a3.jpeg);
+        background-repeat: no-repeat;
+    }  75%{
+        background-image: url(./img/a4.jpeg);
+        background-repeat: no-repeat;
+    }  100%{
+        background-image: url(./img/OIP.jpeg);
+        background-repeat: no-repeat;
+    }
+}
+.Animations__description{
+    font-size: 40px;
+    flex-wrap: wrap;
+    display: flex;
+}
+.Animations__description{
+    width:2px;
+    height:400px;
+    background-color: black;
+    border:none;
+    margin: 0 20px;  
+}
+.Animations__words h2{
+    width:50%;
+    height:100%;   
+    position: absolute;
+    right:0;
+    top: 70px;    
+}
+.Animations__words__browse{
+    position: absolute;
+   font-size: 20px;
+    top:40%;
+    margin: 10px;
+
+}
+.Animations__words__buttom{
+    background-color:#002B11;
+    color:white;
+    border-radius: 30px;
+    padding: 20px;
+    position:absolute;
+    top:60%;
+   margin-left:14%;
+}
+.Interests{
+    height:350px;
+    width:70%;
+    margin: 30px auto;
+    padding:10px;
+    border-radius: 10px;
+}
+.Interests__img
+{
+    display:flex;
+    gap:20px;
+    justify-content: space-around;
+    position: relative;
+}
+.Interests__img img{
+    width:100%;
+    height:250px;
+    border-radius: 10px;
+}
+.Interests__img__p1 h1{
+    position: absolute;
+    left:3%;
+    top:80%;
+    color: white;
+   
+}
+.Interests__img__p2 h1{
+    position: absolute;
+    left:29%;
+    top:80%;
+    color: white;
+   
+}  
+.Interests__img__p3 h1{
+    position: absolute;
+    left:55%;
+    top:80%;
+    color: white;
+   
+}  
+.Interests__img__p4 h1{
+    position: absolute;
+    left:80%;
+    top:80%;
+    color: white;
+   
+}  
+.experiences{
+     width:70%;
+    margin: 30px auto;
+    padding:10px;
+    border-radius: 10px;
+       
+}
+.experiences h1,p{
+    padding:5px;
+}
+.experiences_description{
+    display: flex;
+    gap:10px;
+    padding-top:10px;
+    
+}
+.experiences_description__d1 img{
+    width:250px;
+    height:75%;
+    border-radius: 10px;
+    padding-bottom: 10px;;
+}
+.footer
+{
+    background-color:whitesmoke;
+    color:#002B11;
+    
+}
+.footer-one 
+{
+    padding:10px;
+    margin:30px auto;
+     width:70%;
+    padding:10px;
+    border-radius: 10px;
+
+}
+.footer-one td{
+    width:200px;
+    height:25px;
+}
+.footer-two
+{
+    display: flex;
+    margin-top:20px;
+    padding:5px;
+    justify-content: space-between;
+}
+
+
+
+
+
+
+
